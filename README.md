@@ -1,12 +1,12 @@
-# Stack Overflow NLP Knowledge Base
+# Analysing natural language processing questions on Stack Overflow
 
-This group project builds a structured knowledge base of real-world Natural Language Processing problems and accepted solutions from Stack Overflow. It collects NLP-related question-answer pairs, cleans and analyzes the text, and compares rule-based categorization with two unsupervised topic-discovery methods: Latent Dirichlet Allocation (LDA) and K-means.
+Our team analysed over 27,000 Stack Overflow questions with accepted answers to find out where developers struggled with natural language processing (NLP). Implementation issues were the largest category, with 5,525 questions.
 
-The aim was to make recurring developer challenges easier to explore while also studying how NLP tools, tasks, and discussion trends changed over time.
+We used keyword patterns to identify familiar problems and compared two methods for discovering topics in a sample of 5,000 posts. Latent Dirichlet Allocation (LDA) allowed a question to cover multiple topics. K-means assigned each question to a single group.
 
 ## Project outcome
 
-The completed dataset contained:
+The saved collection and analysis notebooks contain 27,783 posts. The [group report](Assignment2_NLP_Report.pdf) lists 27,196 entries and provides the following summary. The repository does not explain the difference in counts.
 
 - **27,196** Stack Overflow posts with accepted answers;
 - posts from **January 1, 2010 to October 1, 2024**;
@@ -47,7 +47,7 @@ LDA and K-means were each evaluated with 20 topics/clusters on a 5,000-post samp
 - classical methods such as TF-IDF and stemming;
 - modern topics such as BERT, transformers, large language models, and Llama.
 
-Only questions with an accepted answer are retained, creating a verified problem-solution pair. For each post, the pipeline stores:
+The collector retains questions with an answer accepted by the person who asked the question. For each post, the pipeline stores:
 
 - title;
 - question description;
